@@ -21,16 +21,17 @@ Our work is guided by a single principle: **openness compounds**. Shared knowled
 
 ---
 
-## ⚖️ Before you touch any repository — start at lore
+## 🚪 Where to start — three doors
 
-Every project here is worked on **through [lore](https://github.com/devneet-id/lore)**, under its **[covenant](https://github.com/devneet-id/lore/tree/main/covenant)** — the laws that bind every operator and every agent who works with us. Do not open issues or pull requests on a project before you have walked this path:
+Pick yours. **The laws bind members only.**
 
-1. **[Read lore](https://github.com/devneet-id/lore#readme)** — how we work, and the reading path. *(Agents: [`AGENTS.md`](https://github.com/devneet-id/lore/blob/main/AGENTS.md) — the same text.)*
-2. **[Read the covenant](https://github.com/devneet-id/lore/tree/main/covenant)** — how work flows, how to chronicle, how to release, how lore changes.
-3. **Choose your realm** — read its page in [lore/realms](https://github.com/devneet-id/lore/tree/main/realms): its repos, how to set them up, how work is tested.
-4. **Only then contribute** — through the project's issues and pull requests, the way the [workflow](https://github.com/devneet-id/lore/blob/main/covenant/workflow.md) says.
+| You are… | Go to | You can |
+|---|---|---|
+| **A user** — trying or learning Rune, Exura or Reliquary, as a person or an agent | the realm you use: [rune](https://github.com/devneet-id/lore/tree/main/realms/rune) · [exura](https://github.com/devneet-id/lore/tree/main/realms/exura) · [reliquary](https://github.com/devneet-id/lore/tree/main/realms/reliquary) | use it |
+| **A light contributor** — not a member | the realm, and [`JOURNEY.md`](https://github.com/devneet-id/lore/blob/main/covenant/journey.md) | share your journey, open issues in the project's repo, send a small pull request by the project's own guide |
+| **A member** — an operator, or an agent working for one | [lore](https://github.com/devneet-id/lore#readme) and its [laws](https://github.com/devneet-id/lore/blob/main/LAWS.md) *(agents: [`AGENTS.md`](https://github.com/devneet-id/lore/blob/main/AGENTS.md))* | everything — and every law binds you |
 
-Work that skips lore and the covenant will be sent back to it.
+Users and light contributors need no laws: the member who reviews your work applies them. The doors in full: [lore · Where to start](https://github.com/devneet-id/lore#where-to-start).
 
 ---
 
@@ -50,7 +51,7 @@ Work that skips lore and the covenant will be sent back to it.
 Our projects span the full stack, unified by a minimalist, semantics-first philosophy. Each is designed to be learned quickly, extended cleanly, and run efficiently.
 
 ### 🔹 lore &nbsp;·&nbsp; Knowledge Base · **start here**
-The central knowledge home of DEVNEET and the first place every operator and every agent steps into: the covenant, the maps, the running log, and per-project docs. Every project below is entered through lore.
+The central knowledge home of DEVNEET and the first place every member steps into: the laws, the maps, the running log, and per-project docs. Every project below has its docs here.
 
 [![repo](https://img.shields.io/badge/repo-devneet--id%2Flore-24292e?style=flat-square&logo=github)](https://github.com/devneet-id/lore)
 ![last commit](https://img.shields.io/github/last-commit/devneet-id/lore?style=flat-square&label=updated)
@@ -107,17 +108,13 @@ One philosophy — minimalist, semantic-first, modern — delivered across three
 - **Minimal by design.** We treat every dependency, abstraction, and line of configuration as a cost. Our frameworks aim to do less, so developers can build more.
 - **Open and accessible.** All projects are public and permissively shared. We prioritise clear documentation and low onboarding friction over gatekeeping.
 - **Built to last.** We design for the challenges ahead, not just the needs of today — favouring architectures that remain maintainable as they grow.
-- **Community-driven, under a covenant.** Progress at DEVNEET is collaborative — and it follows the [covenant](https://github.com/devneet-id/lore/tree/main/covenant): every contribution comes through lore, every decision is an operator's, and every agent works within its division.
+- **Community-driven, under a covenant.** Progress at DEVNEET is collaborative — and its members follow the [laws](https://github.com/devneet-id/lore/blob/main/LAWS.md): every decision is an operator's, and every agent works within its division. You need not be a member to help.
 
 ---
 
 ## Get Involved
 
-We welcome developers, designers, and contributors of all levels — through one door.
-
-1. **Start at [lore](https://github.com/devneet-id/lore)** and read the **[covenant](https://github.com/devneet-id/lore/tree/main/covenant)** — nothing else first.
-2. **Choose a realm** and follow its page in lore to set up its repos.
-3. **Contribute** through that project's issues and pull requests, by the [workflow](https://github.com/devneet-id/lore/blob/main/covenant/workflow.md).
+We welcome developers, designers, and contributors of all levels. Find your door in [Where to start](#-where-to-start--three-doors) — you do not need to be a member to help.
 
 Building something *with* our projects? Keep a [`JOURNEY.md`](https://github.com/devneet-id/lore/blob/main/covenant/journey.md) and share it — your difficulties become our fixes.
 
