@@ -1,5 +1,9 @@
 **An open community building fast, simple, and accessible software systems.**
 
+> [!IMPORTANT]
+> **DEVNEET is restructuring its workflow, expected to be ready in early 2027.**
+> Work is moving to a scheme based on **Headquarters (HQ)**: members and their agents gather in HQ, and each project works on its own in its repo. Until the new scheme is published, please wait before relying on lore's laws and reading path: they are being rewritten. The projects themselves keep running.
+
 <p>
   <img alt="Location" src="https://img.shields.io/badge/based_in-Indonesia-red?style=flat-square">
   <img alt="Focus" src="https://img.shields.io/badge/focus-open_source-0A66C2?style=flat-square">
@@ -27,11 +31,11 @@ Pick yours. **The laws bind members only.**
 
 | You are… | Go to | You can |
 |---|---|---|
-| **A user** — trying or learning Rune, Exura or Reliquary, as a person or an agent | the realm you use: [rune](https://github.com/devneet-id/lore/tree/main/realms/rune) · [exura](https://github.com/devneet-id/lore/tree/main/realms/exura) · [reliquary](https://github.com/devneet-id/lore/tree/main/realms/reliquary) | use it |
-| **A light contributor** — not a member | the realm, and [`JOURNEY.md`](https://github.com/devneet-id/lore/blob/main/covenant/journey.md) | share your journey, open issues in the project's repo, send a small pull request by the project's own guide |
-| **A member** — an operator, or an agent working for one | [lore](https://github.com/devneet-id/lore#readme) and its [laws](https://github.com/devneet-id/lore/blob/main/LAWS.md) *(agents: [`AGENTS.md`](https://github.com/devneet-id/lore/blob/main/AGENTS.md))* | everything — and every law binds you |
+| **A user** — trying or learning Rune, Exura or Reliquary, as a person or an agent | the project's own repo: [rune](https://github.com/devneet-id/rune) · [exura](https://github.com/devneet-id/exura) · [reliquary](https://github.com/devneet-id/reliquary) — its docs live on its `docs` branch | use it |
+| **A light contributor** — not a member | the project's repo, and [`JOURNEY.md`](https://github.com/devneet-id/lore/blob/main/covenant/journey.md) | share your journey, open issues in the project's repo, send a small pull request by the project's own guide |
+| **A member** — an operator, or an agent working for one | your project's repo and its issues; the organization's work through **Headquarters (HQ)** | work in your repo; **wait for the 2027 scheme** before following lore's reading path |
 
-Users and light contributors need no laws: the member who reviews your work applies them. The doors in full: [lore · Where to start](https://github.com/devneet-id/lore#where-to-start).
+Each project now stands on its own: branches `main`, versions, `dev` (the workshop) and `docs`; its work runs on its own issues. Users and light contributors need no laws: the member who reviews your work applies them.
 
 ---
 
@@ -50,8 +54,8 @@ Users and light contributors need no laws: the member who reviews your work appl
 
 Our projects span the full stack, unified by a minimalist, semantics-first philosophy. Each is designed to be learned quickly, extended cleanly, and run efficiently.
 
-### 🔹 lore &nbsp;·&nbsp; Knowledge Base · **start here**
-The central knowledge home of DEVNEET and the first place every member steps into: the laws, the maps, the running log, and per-project docs. Every project below has its docs here.
+### 🔹 lore &nbsp;·&nbsp; Laws · **under restructuring**
+DEVNEET's laws, being rewritten for the 2027 scheme on Headquarters (HQ). The projects' docs have moved to each project's own `docs` branch.
 
 [![repo](https://img.shields.io/badge/repo-devneet--id%2Flore-24292e?style=flat-square&logo=github)](https://github.com/devneet-id/lore)
 ![last commit](https://img.shields.io/github/last-commit/devneet-id/lore?style=flat-square&label=updated)
@@ -108,7 +112,7 @@ One philosophy — minimalist, semantic-first, modern — delivered across three
 - **Minimal by design.** We treat every dependency, abstraction, and line of configuration as a cost. Our frameworks aim to do less, so developers can build more.
 - **Open and accessible.** All projects are public and permissively shared. We prioritise clear documentation and low onboarding friction over gatekeeping.
 - **Built to last.** We design for the challenges ahead, not just the needs of today — favouring architectures that remain maintainable as they grow.
-- **Community-driven, under a covenant.** Progress at DEVNEET is collaborative — and its members follow the [laws](https://github.com/devneet-id/lore/blob/main/LAWS.md): every decision is an operator's, and every agent works within its division. You need not be a member to help.
+- **Community-driven, under a covenant.** Progress at DEVNEET is collaborative: every decision is an operator's, and every agent works within its project. The laws are being rewritten for 2027. You need not be a member to help.
 
 ---
 
